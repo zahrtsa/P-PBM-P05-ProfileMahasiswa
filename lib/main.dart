@@ -17,16 +17,12 @@ class MyApp extends StatelessWidget {
       // TEMA MODERN (Material 3)
       theme: ThemeData(
         useMaterial3: true,
-        // Kita pakai warna biru dari logo kamu
         colorScheme: ColorScheme.fromSeed(
           seedColor: const Color(0xFF4A89FF),
           primary: const Color(0xFF4A89FF),
-          surface: const Color(
-            0xFFF8FAFF,
-          ), // Warna background agak kebiruan dikit biar mewah
+          surface: const Color(0xFFF8FAFF),
         ),
 
-        // Atur gaya teks AppBar secara global supaya konsisten bagus
         appBarTheme: const AppBarTheme(
           centerTitle: true,
           backgroundColor: Colors.transparent,
@@ -39,7 +35,6 @@ class MyApp extends StatelessWidget {
           ),
         ),
 
-        // Atur bentuk tombol biar ngga kaku (sedikit membulat)
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
             shape: RoundedRectangleBorder(

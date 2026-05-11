@@ -68,5 +68,10 @@
 		</array>
 		<key>UIStatusBarHidden</key>
 		<false/>
+
+		<key>NSCameraUsageDescription</key>
+        <string>Digunakan untuk mengambil foto profil</string>
+        <key>NSPhotoLibraryUsageDescription</key>
+        <string>Digunakan untuk memilih foto dari galeri</string>
 	</dict>
 </plist>
